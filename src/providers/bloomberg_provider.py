@@ -1,18 +1,12 @@
 from pathlib import Path
 import json
 
-CANDIDATE_PATHS = [
-    Path("data/sample/bloomberg_reference_sample.json"),
-    Path("../data/sample/bloomberg_reference_sample.json"),
-    Path("../../data/sample/bloomberg_reference_sample.json"),
-]
+REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
+REFERENCE_SAMPLE = REPOSITORY_ROOT / "data" / "sample" / "bloomberg_reference_sample.json"
 
 
 def get_reference_sample_path():
-    for p in CANDIDATE_PATHS:
-        if p.exists():
-            return p
-    return CANDIDATE_PATHS[0]
+    return REFERENCE_SAMPLE
 
 
 BLOOMBERG_IDENTIFIERS = {
