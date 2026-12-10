@@ -6,13 +6,12 @@
 - GitHub: @AlexandreOml
 
 ## Contribution (TD09–TD12)
-
 - TD10: completed the Bloomberg stage integration in src/main.py
   (build_market_snapshot(), terminal consumes the snapshot, honest
   APPROVED_SAMPLE label) — PR #13, branch feature/market-snapshot
-- TD11: Dash dashboard src/dashboard.py, dash + plotly in
-  requirements.txt — PR #14, branch feature/dash-dashboard (reviewed by @nicolfr7)
-- TD12: review of the final release PR — PR #__ (to fill)
+- TD11 (bonus): Dash dashboard src/dashboard.py, dash + plotly in
+  requirements.txt — PR #14 (reviewed by @nicolfr7)
+- TD12 (bonus): not done yet
 
 ## Work completed
 
