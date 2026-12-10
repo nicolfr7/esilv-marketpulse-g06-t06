@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import src.analytics as analytics
 from src.providers.bloomberg_provider import fetch_bloomberg_prices
 
-DATA_DIR = Path("data/sample")
+DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "sample"
 
 # "bloomberg" (TD10 final provider), "yahoo" (TD08) or "csv" (local file)
 PROVIDER = "bloomberg"

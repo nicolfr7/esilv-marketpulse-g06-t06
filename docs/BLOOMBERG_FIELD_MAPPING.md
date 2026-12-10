@@ -5,7 +5,8 @@
 APPROVED_SAMPLE
 
 - Source: `data/sample/bloomberg_reference_sample.json`
-- Reference: `docs/10_BLOOMBERG_INSTRUCTOR_REFERENCE.md` (not yet reviewed; mapping to be confirmed against it)
+- Reference: `labs/10_BLOOMBERG_INSTRUCTOR_REFERENCE.md` (instructor starter repository, not copied into this team repository)
+- Verification: the canonical rows produced by `src/providers/bloomberg_provider.py` match `data/sample/bloomberg_reference_expected.json` exactly (42 rows)
 - Live connectivity: not demonstrated
 
 The sample values are illustrative teaching values, not certified Bloomberg historical observations.
